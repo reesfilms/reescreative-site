@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rees Creative | I fix websites for outdoor businesses</title>
+<meta name="description" content="I'm Cooper Rees. I find what's broken on your outfitter, guide, ranch, lodge or shop website and fix it. First fix $195. You pay only after it works.">
+<meta name="theme-color" content="#16201c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rees Creative">
+<meta property="og:title" content="I fix broken websites for outdoor businesses">
+<meta property="og:description" content="I find what's broken on your site and fix it. First fix $195. You pay only after it works.">
+<meta property="og:image" content="https://reescreativellc.com/img/og.jpg">
+<meta property="og:url" content="https://reescreativellc.com/">
+<link rel="canonical" href="https://reescreativellc.com/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cooper Rees with a full pack, looking up at a snowy Colorado summit">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316201c'/%3E%3Cpath d='M14 46V18h11.5c6 0 9.500 3.300 9.500 8.400 0 3.900-2.100 6.600-5.600 7.700L36 46h-6.300l-5.700-11H19.500v11zM19.500 30.500h5.400c2.900 0 4.500-1.500 4.500-3.900s-1.600-3.800-4.500-3.800h-5.400z' fill='%23f3efe6'/%3E%3Cpath d='M52 27.500c-1-3-3.300-4.900-6.500-4.900-4.300 0-7.200 3.600-7.200 9.400s2.900 9.400 7.200 9.400c3.200 0 5.500-1.900 6.500-4.900' fill='none' stroke='%23d9783f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/hero-1400.jpg" imagesrcset="img/hero-900.jpg 900w, img/hero-1400.jpg 1400w, img/hero-2000.jpg 2000w" imagesizes="100vw" media="(min-width: 700px)">
+<link rel="preload" as="image" href="img/hero-tall-780.jpg" imagesrcset="img/hero-tall-480.jpg 480w, img/hero-tall-780.jpg 780w" imagesizes="100vw" media="(max-width: 699px)">
+<style>
+:root{
+  --paper:#f3efe6;
+  --ink:#18201c;
+  --pine:#16201c;
+  --soft:#4c564f;
+  --rust:#a4461c;      /* buttons and links on paper: 5.6:1 with white, 5:1 on paper */
+  --rust-lit:#f0a070;  /* same hue, for dark backgrounds */
+  --line:rgba(24,32,28,.16);
+  --pad:clamp(20px,5vw,72px);
+  --sans:"Avenir Next","Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(38px,6.2vw,84px)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px 14px;z-index:20}
+.skip:focus{left:8px;top:8px}
+a:focus-visible,.btn:focus-visible{outline:3px solid #ffd9a8;outline-offset:3px}
+.on-paper a:focus-visible{outline-color:var(--rust)}
+
+.btn{display:inline-block;background:var(--rust);color:#fff;font-weight:700;font-size:18px;text-decoration:none;padding:16px 26px;border-radius:4px;line-height:1.2;transition:background .2s,transform .2s}
+.btn:hover{background:#8a3914;transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;color:#fff;display:flex;flex-direction:column;overflow:hidden;background:#1b2a44}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:72% 50%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,14,22,.80) 0%,rgba(9,14,22,.58) 34%,rgba(9,14,22,0) 62%),linear-gradient(180deg,rgba(9,14,22,.45) 0,rgba(9,14,22,0) 22%)}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px var(--pad)}
+.mark{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none}
+.top a.mail{font-size:16px;font-weight:600;text-underline-offset:4px}
+.hero-copy{position:relative;z-index:2;margin:auto 0;padding:0 var(--pad) 9vh;max-width:900px}
+.hero h1{font-size:clamp(40px,7.4vw,112px);max-width:9.5em}
+.hero .offer{margin-top:28px;font-size:clamp(19px,1.9vw,25px);line-height:1.38;font-weight:500;max-width:22em}
+.hero .offer b{font-weight:800;white-space:nowrap}
+.hero .btn{margin-top:30px}
+
+/* ---------- what I fix ---------- */
+.fix{padding:clamp(72px,11vw,160px) var(--pad) clamp(64px,9vw,130px);display:grid;gap:clamp(36px,5vw,80px);grid-template-columns:minmax(0,5fr) minmax(0,9fr);align-items:start}
+.fix .lead{margin-top:22px;color:var(--soft);max-width:17em;font-size:20px}
+.faults li{padding:22px 0 24px;border-top:1px solid var(--line)}
+.faults li:last-child{border-bottom:1px solid var(--line)}
+.faults h3{font-size:clamp(24px,2.7vw,36px);font-weight:750;letter-spacing:-.015em;line-height:1.12}
+.faults p{margin-top:6px;color:var(--soft);max-width:30em}
+
+/* ---------- what you get back (sample) ---------- */
+.back{background:#e8e2d4;padding:clamp(64px,9vw,130px) var(--pad);display:grid;gap:clamp(32px,5vw,80px);grid-template-columns:minmax(0,5fr) minmax(0,9fr);align-items:start}
+.back .lead{margin-top:22px;color:#3f4942;max-width:17em;font-size:20px}
+.sheet{background:#fffdf8;color:var(--ink);border:1px solid rgba(24,32,28,.28);border-radius:3px;box-shadow:0 18px 40px -22px rgba(24,32,28,.45);max-width:760px;transform:rotate(-.4deg)}
+.sheet .tag{background:var(--ink);color:#fff;font-weight:800;font-size:clamp(17px,1.5vw,21px);padding:11px clamp(18px,3vw,36px)}
+.sheet-in{padding:clamp(20px,3vw,36px) clamp(18px,3vw,36px) clamp(18px,2.6vw,30px)}
+.sheet .who{font-size:clamp(21px,2vw,27px);font-weight:750;letter-spacing:-.01em;line-height:1.2}
+.finds{margin-top:18px}
+.finds li{border-top:1px solid var(--line);padding:18px 0 20px}
+.finds h4{margin:0;font-size:clamp(19px,1.7vw,23px);font-weight:750;line-height:1.2;color:#8a3914}
+.finds dl{margin:10px 0 0}
+.finds dt{font-weight:700;font-size:16px;margin-top:10px}
+.finds dd{margin:2px 0 0;color:#3f4942;font-size:17px;line-height:1.45;max-width:34em}
+.sheet .fine{border-top:1px solid var(--line);padding-top:14px;font-size:15px;color:var(--soft)}
+
+.band{position:relative}
+.band img{width:100%;height:clamp(260px,56vw,760px);object-fit:cover;object-position:30% 45%}
+
+/* ---------- how it works ---------- */
+.how{background:var(--pine);color:#f1ede3;padding:clamp(72px,10vw,150px) var(--pad)}
+.steps{margin-top:clamp(36px,5vw,70px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.steps li{border-top:2px solid rgba(241,237,227,.3);padding-top:20px}
+.steps .when{display:block;color:var(--rust-lit);font-weight:700;font-size:17px;margin-bottom:8px}
+.steps h3{font-size:clamp(24px,2.4vw,32px);font-weight:750;letter-spacing:-.015em;line-height:1.14}
+.steps p{margin-top:10px;color:#cfd3c9;max-width:24em}
+.price{margin-top:clamp(56px,8vw,120px);max-width:1100px}
+.price .big{font-size:clamp(34px,5.6vw,80px);font-weight:800;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+.price .care{margin-top:22px;font-size:clamp(20px,2.1vw,27px);color:#cfd3c9}
+.price .care b{color:#f1ede3}
+
+/* ---------- about ---------- */
+.about{padding:clamp(72px,11vw,160px) var(--pad);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:clamp(36px,6vw,100px);align-items:center}
+.shots{position:relative;padding-bottom:14%}
+.shots .face{width:70%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:3px}
+.shots .river{position:absolute;right:0;bottom:0;width:60%;aspect-ratio:3/2;object-fit:cover;object-position:60% 50%;border-radius:3px;border:8px solid var(--paper)}
+.about h2{font-size:clamp(36px,5vw,68px)}
+.about .bio{margin-top:26px;font-size:clamp(19px,1.55vw,22px);line-height:1.55;max-width:30em}
+.about .bio + .bio{margin-top:16px}
+.about .note{margin-top:22px;font-size:15px;color:var(--soft)}
+
+/* ---------- contact ---------- */
+.contact{background:var(--pine);color:#f1ede3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.contact .words{padding:clamp(64px,9vw,140px) var(--pad);align-self:center}
+.contact p.say{margin-top:20px;font-size:20px;color:#cfd3c9;max-width:22em}
+.contact .btn{margin-top:30px}
+.contact .addr{display:block;margin-top:14px;font-size:17px;color:#cfd3c9;overflow-wrap:anywhere}
+.contact .call{margin-top:34px;padding-top:22px;border-top:1px solid rgba(241,237,227,.25);font-size:20px;font-weight:600;max-width:22em}
+.contact .view{min-height:420px;position:relative}
+.contact .view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+
+footer{background:#0f1613;color:#b9bfb5;font-size:15px;padding:26px var(--pad);text-align:left}
+
+/* ---------- phone ---------- */
+@media (max-width:699px){
+  body{font-size:17px}
+  .hero picture img{object-position:50% 50%}
+  .hero::after{background:linear-gradient(180deg,rgba(9,14,22,.50) 0,rgba(9,14,22,.12) 34%,rgba(9,14,22,0) 48%,rgba(9,14,22,.72) 74%,rgba(9,14,22,.90) 100%)}
+  .top{padding:18px var(--pad)}
+  .hero-copy{margin:0;padding:10px var(--pad) 30px;flex:1;display:flex;flex-direction:column;max-width:none}
+  .hero h1{font-size:clamp(36px,10.6vw,46px);max-width:8.2em}
+  .hero .offer{margin-top:auto;font-size:19px}
+  .hero .btn{margin-top:18px;text-align:center;display:block}
+  .fix,.about,.contact{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .band img{object-position:22% 50%;height:72vw}
+  .shots{padding-bottom:20%}
+  .contact .view{min-height:0;height:68vw;order:-1}
+  .contact .btn{display:block;text-align:center}
+  .back{grid-template-columns:minmax(0,1fr);padding-top:56px;padding-bottom:60px}
+  .sheet{transform:none}
+  .fix{padding-top:60px;padding-bottom:52px}
+  .faults li{padding:17px 0 19px}
+  .how{padding-top:60px;padding-bottom:60px}
+  .steps{margin-top:30px;gap:24px}
+  .price{margin-top:44px}
+  .about{padding-top:60px;padding-bottom:60px}
+  .contact .words{padding-top:52px;padding-bottom:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero picture img{animation:none}
+  .btn{transition:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#fix">Skip to what I fix</a>
+
+<header class="hero">
+  <picture>
+    <source media="(max-width:699px)" srcset="img/hero-tall-480.jpg 480w, img/hero-tall-780.jpg 780w" sizes="100vw">
+    <img src="img/hero-1400.jpg" srcset="img/hero-900.jpg 900w, img/hero-1400.jpg 1400w, img/hero-2000.jpg 2000w" sizes="100vw" width="2000" height="1125" alt="Cooper Rees with a full pack, looking up at a snowy Colorado summit" fetchpriority="high">
+  </picture>
+  <div class="top">
+    <a class="mark" href="#top" aria-label="Rees Creative, top of page">Rees Creative</a>
+    <a class="mail" data-email href="mailto:cooper@reesfilms.com?subject=My%20website">Email Cooper</a>
+  </div>
+  <div class="hero-copy" id="top">
+    <h1>I fix broken websites for outdoor businesses.</h1>
+    <p class="offer">I find what’s broken on your site and fix it. <b>First fix $195.</b> You pay only after it works.</p>
+    <a class="btn" data-email href="mailto:cooper@reesfilms.com?subject=My%20website">Send me your site</a>
+  </div>
+</header>
+
+<main class="on-paper">
+  <section class="fix" id="fix">
+    <div>
+      <h2>What I fix</h2>
+      <p class="lead">Outfitters, guides, guest ranches, lodges, paddle, surf and dive shops, campgrounds, eco shops. Six things I look for first.</p>
+    </div>
+    <ul class="faults">
+      <li><h3>Dead booking links</h3><p>“Book now” lands on an error page, so the guest books somewhere else.</p></li>
+      <li><h3>Last year’s dates</h3><p>Old season, old prices, a trip you stopped running.</p></li>
+      <li><h3>Forms that go nowhere</h3><p>Someone asks about a trip. The message never reaches you.</p></li>
+      <li><h3>Broken on a phone</h3><p>Text off the edge of the screen. A menu that won’t open.</p></li>
+      <li><h3>Slow pages</h3><p>Huge photos that never load on one bar of signal.</p></li>
+      <li><h3>Buttons that call the wrong number</h3><p>Tap to call rings a line you dropped years ago.</p></li>
+    </ul>
+  </section>
+
+  <section class="back" id="sample">
+    <div>
+      <h2>What you get back</h2>
+      <p class="lead">One page, in plain words. Here’s a made-up one so you can see the shape of it.</p>
+    </div>
+    <article class="sheet" aria-label="Sample site check for an invented business">
+      <p class="tag">Sample: not a real business</p>
+      <div class="sheet-in">
+        <h3 class="who">Site check: Example River Outfitters</h3>
+        <ol class="finds">
+          <li>
+            <h4>“Book Now” leads to a missing page</h4>
+            <dl>
+              <dt>What a guest sees</dt>
+              <dd>They tap Book Now on the float trips page and land on “Page not found.” There’s no other way to book from there.</dd>
+              <dt>What I’d fix first</dt>
+              <dd>Point the button at the booking page that works, then try every other Book Now on the site.</dd>
+            </dl>
+          </li>
+          <li>
+            <h4>Rates still show last season</h4>
+            <dl>
+              <dt>What a guest sees</dt>
+              <dd>Last season’s dates sit above the prices, so they can’t tell what a trip costs now or whether you’re still running it.</dd>
+              <dt>What I’d fix first</dt>
+              <dd>Put this season’s dates and prices on the page, from your own list, and take down the trips you’ve stopped running.</dd>
+            </dl>
+          </li>
+        </ol>
+        <p class="fine">Made up to show the layout. Yours is about your site.</p>
+      </div>
+    </article>
+  </section>
+
+  <figure class="band">
+    <img src="img/climb-1200.jpg" srcset="img/climb-700.jpg 700w, img/climb-1200.jpg 1200w, img/climb-1800.jpg 1800w" sizes="100vw" width="1800" height="1013" loading="lazy" alt="Cooper hiking up a rocky slope with a full pack, an alpine lake and snowy peaks behind him">
+  </figure>
+</main>
+
+<section class="how" id="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><span class="when">First</span><h3>Send me your web address.</h3><p>I go through your site on a phone and on a computer, the way a guest would.</p></li>
+    <li><span class="when">Then</span><h3>I send back a short list.</h3><p>What’s broken, in plain words. You pick what gets fixed first.</p></li>
+    <li><span class="when">Last</span><h3>I fix it. You check it.</h3><p>When you’ve seen it work, you pay. If I can’t fix it, you owe nothing.</p></li>
+  </ol>
+  <div class="price">
+    <p class="big">First fix $195. You pay only after it works.</p>
+    <p class="care">New season, new dates? Same deal: <b>$195</b>, after it works.</p>
+  </div>
+</section>
+
+<section class="about on-paper" id="about">
+  <div class="shots">
+    <img class="face" src="img/cooper-road-480.jpg" srcset="img/cooper-road-480.jpg 480w, img/cooper-road-840.jpg 840w" sizes="(max-width:699px) 66vw, 31vw" width="840" height="1050" loading="lazy" alt="Cooper Rees in glasses and a blue down jacket, driving through open country">
+    <img class="river" src="img/paddle-700.jpg" srcset="img/paddle-700.jpg 700w, img/paddle-1200.jpg 1200w" sizes="(max-width:699px) 60vw, 28vw" width="1200" height="675" loading="lazy" alt="Cooper paddling a small raft on a river under red cliffs">
+  </div>
+  <div>
+    <h2>I’m Cooper Rees.</h2>
+    <p class="bio">I’m 22, I live in Colorado, and most of my free days go to the mountains: hiking above treeline, skiing fast, paddling canyon rivers. I film every trip.</p>
+    <p class="bio">By day I’m a plumbing apprentice, so I know what it means to show up and finish the job. Rees Creative is where I put that to work. I fix websites for outdoor, adventure and earth-friendly businesses, so the site finally matches the experience.</p>
+    <p class="note">Every photo here is a frame from my own trip footage.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="words">
+    <h2>Tell me what’s broken.</h2>
+    <p class="say">Or just send the address and I’ll find it.</p>
+    <a class="btn" data-email href="mailto:cooper@reesfilms.com?subject=My%20website">Email Cooper</a>
+    <a class="addr" data-email data-email-text href="mailto:cooper@reesfilms.com?subject=My%20website">cooper@reesfilms.com</a>
+    <p class="call">Want to talk? Tell me a good time and I’ll call you, 7am to 7pm Mountain.</p>
+  </div>
+  <div class="view">
+    <img src="img/overlook-1200.jpg" srcset="img/overlook-700.jpg 700w, img/overlook-1200.jpg 1200w, img/overlook-1800.jpg 1800w" sizes="(max-width:699px) 100vw, 50vw" width="1800" height="1013" loading="lazy" alt="Cooper from behind with a day pack, looking out over a wide canyon">
+  </div>
+</section>
+
+<footer>Rees Creative LLC · 834 S Perry St PMB F # 1435, Castle Rock, CO 80104</footer>
+
+<script>
+
+var CONTACT_EMAIL = "cooper@reesfilms.com";
+/* ====================================================================================== */
+(function () {
+  var links = document.querySelectorAll("a[data-email]");
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = "mailto:" + CONTACT_EMAIL + "?subject=My%20website";
+    if (links[i].hasAttribute("data-email-text")) links[i].textContent = CONTACT_EMAIL;
+  }
+})();
+</script>
+</body>
+</html>
